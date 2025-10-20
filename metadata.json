@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Chatbot",
+  "description": "An intelligent chatbot powered by Gemini API, designed for professional conversations, image processing, image restoration, and object removal, with a UI inspired by a modern chat application.",
+  "requestFramePermissions": []
+}
